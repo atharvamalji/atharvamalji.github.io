@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog Post Title - Atharva Malji</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --color-darkred: #7f1d1d;
+        --color-red: #b91c1c;
+        --color-lightred: #ef4444;
+        --color-lightred-soft: #f87171;
+        --color-creme: #f9f5f0;
+      }
+      body {
+        background-color: var(--color-creme);
+        color: var(--color-darkred);
+        font-family: "Inter", sans-serif;
+      }
+      /* Styling for code blocks */
+      pre {
+        background-color: #2d2d2d;
+        color: #f8f8f2;
+        padding: 1rem;
+        border-radius: 0.375rem;
+        overflow-x: auto;
+        font-family: "Fira Code", monospace, monospace;
+        font-size: 0.9rem;
+      }
+      blockquote {
+        border-left: 4px solid var(--color-red);
+        padding-left: 1rem;
+        color: var(--color-lightred-soft);
+        font-style: italic;
+        margin: 1.5rem 0;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header
+      class="bg-[var(--color-darkred)] text-[var(--color-creme)] py-6 shadow-md"
+    >
+      <div class="max-w-5xl mx-auto px-6 flex justify-between items-center">
+        <a
+          href="/"
+          class="text-3xl font-extrabold hover:text-[var(--color-lightred)] transition"
+        >
+          Atharva Malji
+        </a>
+        <nav class="space-x-6 text-lg">
+          <a href="/#blog" class="hover:text-[var(--color-lightred)] transition"
+            >Blog</a
+          >
+          <a
+            href="/#about"
+            class="hover:text-[var(--color-lightred)] transition"
+            >About</a
+          >
+          <a
+            href="/#skills"
+            class="hover:text-[var(--color-lightred)] transition"
+            >Skills</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main
+      class="flex-grow max-w-5xl mx-auto px-6 py-12 prose prose-red prose-lg bg-[var(--color-creme)]"
+    >
+      <article>
+        <h1 class="text-5xl font-extrabold mb-4">
+          Semantic Search Explained — Combining Vector Embeddings and NLP for
+          Smarter Document Retrieval
+        </h1>
+        <div class="text-sm text-[var(--color-lightred-soft)] mb-8">
+          <time datetime="2025-07-01">July 01, 2025</time> • By Atharva Malji
+        </div>
+
+        <section class="space-y-6">
+          <p>
+            Traditional keyword search often fails to capture the meaning behind
+            queries, especially in specialized or complex domains. Semantic
+            search uses vector embeddings to understand the intent and context
+            of queries, delivering far more relevant results.
+          </p>
+
+          <h2 class="text-3xl font-bold">TF-IDF vs. Embeddings</h2>
+          <p>
+            TF-IDF ranks documents based on keyword frequency but doesn’t
+            understand meaning. Embeddings translate text into vectors that
+            encode semantic relationships, enabling similarity search based on
+            meaning rather than exact words.
+          </p>
+
+          <h2 class="text-3xl font-bold">Vector Databases</h2>
+          <p>
+            To efficiently search millions of embeddings, specialized vector
+            databases like Pinecone, FAISS, or Weaviate are used. They provide
+            fast approximate nearest neighbor search, enabling real-time
+            retrieval.
+          </p>
+
+          <h2 class="text-3xl font-bold">Hybrid Approaches</h2>
+          <p>
+            Some systems combine TF-IDF and embedding-based search to balance
+            speed and semantic accuracy, often re-ranking TF-IDF results with
+            embedding similarity scores.
+          </p>
+
+          <h2 class="text-3xl font-bold">Practical Tips</h2>
+          <ul class="list-disc list-inside">
+            <li>Chunk documents to preserve context during embedding.</li>
+            <li>
+              Use evaluation metrics like precision and recall to fine-tune
+              retrieval.
+            </li>
+            <li>
+              Consider model size and latency when choosing embeddings and LLMs.
+            </li>
+          </ul>
+
+          <p>
+            Semantic search technology is revolutionizing how we find and
+            interact with information, especially in complex fields like policy
+            and education.
+          </p>
+        </section>
+
+        <a
+          href="/#blog"
+          class="inline-block mt-12 px-6 py-3 bg-[var(--color-lightred)] text-[var(--color-darkred)] font-semibold rounded-md shadow hover:bg-[#ff6666] transition"
+        >
+          ← Back to Blog
+        </a>
+      </article>
+    </main>
+
+    <footer
+      class="bg-[var(--color-darkred)] text-[var(--color-creme)] py-6 mt-12 text-center"
+    >
+      <p>© 2025 Atharva Malji. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

@@ -1,79 +1,370 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Atharva Malji - Portfolio</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    /* Customizing Tailwind theme colors */
-    :root {
-      --color-darkred: #2b0000;
-      --color-red: #800000;
-      --color-lightred: #ff4d4d;
-      --color-lightred-soft: #ff9999;
-    }
-  </style>
-</head>
-<body class="bg-[var(--color-darkred)] text-[var(--color-lightred-soft)] min-h-screen font-sans p-6 max-w-4xl mx-auto">
-
-  <header class="border-b-2 border-[var(--color-red)] pb-4">
-    <h1 class="text-5xl font-extrabold text-[var(--color-lightred)] mb-1">Atharva Malji</h1>
-    <p class="text-xl font-semibold text-[var(--color-lightred-soft)]">Computer Science Student & Software Developer | AI/ML Enthusiast</p>
-  </header>
-
-  <main class="mt-8 space-y-12">
-    <section>
-      <h2 class="text-3xl font-bold border-b border-[var(--color-red)] pb-2 mb-4">About Me</h2>
-      <p class="leading-relaxed text-lg max-w-3xl">
-        Hi, I’m Atharva — a passionate CS student at IU diving deep into AI, machine learning, and software development.
-        I love building full-stack applications, working with LLMs, and exploring distributed systems.
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atharva Malji - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --color-darkred: #2b0000;
+        --color-red: #800000;
+        --color-lightred: #ff4d4d;
+        --color-lightred-soft: #ff9999;
+        --color-creme: #fef9f0;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen font-sans bg-[var(--color-creme)]">
+    <!-- Hero Section (40% height) -->
+    <section
+      class="min-h-[60vh] flex flex-col justify-center items-center text-center p-6 space-y-4"
+      style="
+        background-color: var(--color-darkred);
+        color: var(--color-lightred-soft);
+      "
+    >
+      <p
+        class="text-xl font-semibold uppercase tracking-widest text-[var(--color-lightred)]"
+      >
+        Hello, I'm
       </p>
+      <h1
+        class="text-5xl md:text-7xl font-extrabold text-[var(--color-lightred)] leading-tight"
+      >
+        Atharva Malji
+      </h1>
+      <h2 class="md:text-3xl font-semibold text-[var(--color-lightred)]">
+        AI/ML Developer & Software Engineer
+      </h2>
+      <p
+        class="max-w-3xl md:text-lg leading-relaxed text-[var(--color-lightred-soft)] px-4"
+      >
+        Passionate about building intelligent systems and creating innovative
+        solutions through machine learning and modern software development.
+      </p>
+
+      <div class="flex space-x-6">
+        <a
+          href="https://github.com/atharvamalji"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-6 py-2 text-sm bg-[var(--color-creme)] text-[var(--color-darkred)] font-semibold rounded-md shadow-md hover:bg-[#ff6666] transition"
+          aria-label="GitHub"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://linkedin.com/in/linkedin"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-6 py-2 text-sm bg-[var(--color-creme)] text-[var(--color-darkred)] font-semibold rounded-md shadow-md hover:bg-[#ff6666] transition"
+          aria-label="LinkedIn"
+        >
+          LinkedIn
+        </a>
+        <a
+          href="mailto:atmalji@iu.edu"
+          class="px-6 py-2 text-sm bg-[var(--color-creme)] text-[var(--color-darkred)] font-semibold rounded-md shadow-md hover:bg-[#ff6666] transition"
+          aria-label="Email"
+        >
+          Email
+        </a>
+      </div>
     </section>
 
-    <section>
-      <h2 class="text-3xl font-bold border-b border-[var(--color-red)] pb-2 mb-4">Projects & Experience</h2>
-      <ul class="list-disc list-inside space-y-2 text-lg max-w-3xl">
-        <li><strong>RAG Pipeline with Pinecone & Local LLMs:</strong> Created a scalable retrieval-augmented generation system combining vector DB and transformer models.</li>
-        <li><strong>Distributed Video Processing Service:</strong> Built a chunking and assembly pipeline to parallelize video encoding tasks using Redis queues.</li>
-        <li><strong>Master of Jokes Flask App:</strong> Developed a community-driven joke sharing and rating platform with role-based access control.</li>
-      </ul>
-    </section>
+    <!-- Main Content Area (60% height) with creme background -->
+    <main class="min-h-[60vh] text-gray-800 px-8 py-12 max-w-4xl mx-auto">
+      <!-- About Me -->
+      <section class="mb-16">
+        <h2
+          class="text-4xl font-bold border-b-4 border-[var(--color-red)] pb-2 mb-6 text-[var(--color-red)]"
+        >
+          About Me
+        </h2>
+        <div class="space-y-4">
+          <p class="leading-relaxed text-lg max-w-3xl">
+            Hi, I’m Atharva — a passionate CS student at IU diving deep into AI,
+            machine learning, and software development. I love building
+            full-stack applications, working with LLMs, and exploring
+            distributed systems.
+          </p>
 
-    <section>
-      <h2 class="text-3xl font-bold border-b border-[var(--color-red)] pb-2 mb-6">Blog</h2>
+          <p class="leading-relaxed text-lg max-w-3xl">
+            When I'm not training neural networks or optimizing algorithms,
+            you'll find me exploring the latest developments in AI research,
+            contributing to open-source projects, or sharing insights through
+            technical writing.
+          </p>
+          <p class="leading-relaxed text-lg max-w-3xl">
+            I believe in the power of technology to create positive change, and
+            I'm constantly seeking new ways to apply AI and software engineering
+            to build solutions that matter.
+          </p>
+        </div>
+      </section>
 
-      <article class="bg-[#400000] p-6 rounded-md shadow-lg mb-6 max-w-3xl">
-        <h3 class="text-xl font-semibold text-[var(--color-lightred)] mb-1">
-          <a href="#" target="_blank" rel="noopener noreferrer" class="hover:underline">
-            Exploring NLP with Pinecone and LLMs
-          </a>
-        </h3>
-        <time class="block text-[var(--color-lightred-soft)] mb-3">August 2025</time>
-        <p>
-          A deep dive into building a retrieval-augmented generation pipeline using Pinecone vector DB and local LLMs.
-        </p>
-      </article>
+      <section class="mb-16 max-w-4xl mx-auto">
+        <h2
+          class="text-4xl font-bold border-b-4 border-[var(--color-red)] pb-2 mb-8 text-[var(--color-red)]"
+        >
+          Technical Skills
+        </h2>
 
-      <article class="bg-[#400000] p-6 rounded-md shadow-lg mb-6 max-w-3xl">
-        <h3 class="text-xl font-semibold text-[var(--color-lightred)] mb-1">
-          <a href="#" target="_blank" rel="noopener noreferrer" class="hover:underline">
-            Distributed Video Processing at Scale
-          </a>
-        </h3>
-        <time class="block text-[var(--color-lightred-soft)] mb-3">July 2025</time>
-        <p>
-          My experience designing a chunker-processor-assembler system for parallel video encoding using Redis queues.
-        </p>
-      </article>
+        <div class="space-y-2">
+          <!-- Programming Languages -->
+          <div class="flex flex-col sm:flex-row sm:items-start">
+            <div
+              class="w-[14rem] font-semibold text-[var(--color-darkred)] mb-3 sm:mb-0"
+            >
+              Programming Languages
+            </div>
+            <div class="flex flex-wrap gap-3 flex-1">
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Python</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >JavaScript</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >TypeScript</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >R</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >SQL</span
+              >
+            </div>
+          </div>
 
-      <!-- Add more blog posts by duplicating above article block -->
-    </section>
-  </main>
+          <!-- Databases -->
+          <div class="flex flex-col sm:flex-row sm:items-start">
+            <div
+              class="w-[14rem] font-semibold text-[var(--color-darkred)] mb-3 sm:mb-0"
+            >
+              Databases & Vector DBs
+            </div>
+            <div class="flex flex-wrap gap-3 flex-1">
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >PostgreSQL</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Relational DBs</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >FAISS</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Pinecone</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Weaviate</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Redis</span
+              >
+            </div>
+          </div>
 
-  <footer class="mt-16 border-t border-[var(--color-red)] pt-6 text-center text-[var(--color-red)] font-medium">
-    © 2025 Atharva Malji
-  </footer>
+          <!-- Version Control & Collaboration -->
+          <div class="flex flex-col sm:flex-row sm:items-start">
+            <div
+              class="w-[14rem] font-semibold text-[var(--color-darkred)] mb-3 sm:mb-0"
+            >
+              Version Control
+            </div>
+            <div class="flex flex-wrap gap-3 flex-1">
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >GitHub</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Git</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >BitBucket</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >GitLab</span
+              >
+            </div>
+          </div>
 
-</body>
+          <!-- Frameworks & Libraries -->
+          <div class="flex flex-col sm:flex-row sm:items-start">
+            <div
+              class="w-[14rem] font-semibold text-[var(--color-darkred)] mb-3 sm:mb-0"
+            >
+              Frameworks & Libraries
+            </div>
+            <div class="flex flex-wrap gap-3 flex-1">
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >React</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Next.js</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Flask</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Tailwind CSS</span
+              >
+            </div>
+          </div>
+
+          <!-- NLP & Machine Learning -->
+          <div class="flex flex-col sm:flex-row sm:items-start">
+            <div
+              class="w-[14rem] font-semibold text-[var(--color-darkred)] mb-3 sm:mb-0"
+            >
+              NLP & Machine Learning
+            </div>
+            <div class="flex flex-wrap gap-3 flex-1">
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >OpenAI API</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >LLMs</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >scikit-learn</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >spaCy</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Document Classification</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Semantic Search</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Topic Modeling</span
+              >
+              <span
+                class="bg-white border-stone-200 border text-sm text-[var(--color-darkred)] rounded-lg px-3 py-1 font-medium"
+                >Embedding-based Search</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="max-w-6xl mx-auto py-12 bg-[var(--color-creme)]"
+        id="blog"
+      >
+        <h2
+          class="text-4xl font-bold border-b-4 border-[var(--color-red)] pb-2 mb-10 text-[var(--color-red)]"
+        >
+          Blog
+        </h2>
+
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-1">
+          <!-- Blog Card -->
+          <article
+            class="bg-white rounded-xl border border-stone-200 shadow-sm overflow-hidden hover:shadow-2xl transition-shadow duration-300"
+          >
+            <div class="p-6 flex flex-col h-full">
+              <h3
+                class="text-2xl font-semibold text-[var(--color-darkred)] mb-2 hover:text-[var(--color-lightred)] transition-colors"
+              >
+                <a
+                  href="/blogs/building-chatbot-document-qa-openai-vector-db.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="block"
+                >
+                  Building a Chatbot for Document Q&A Using OpenAI and Vector
+                  Databases
+                </a>
+              </h3>
+              <time class="text-gray-500 text-sm mb-4">July 2025</time>
+              <p class="text-gray-700 line-clamp-3">
+                Understanding complex documents quickly is a common challenge,
+                especially in fields like law, policy, and education. Recently,
+                I built a chatbot application that allows users to upload PDFs
+                and ask natural language questions about their content. This
+                combines the power of OpenAI’s GPT-4o-mini with a vector
+                database (Pinecone) for fast, semantic search.
+              </p>
+              <a
+                href="/blogs/building-chatbot-document-qa-openai-vector-db.html"
+                class="mt-6 inline-block self-start bg-[var(--color-lightred)] text-[var(--color-darkred)] font-semibold px-5 py-2 rounded-md shadow-md hover:bg-[#ff6666] transition"
+              >
+                Read More →
+              </a>
+            </div>
+          </article>
+
+          <!-- Blog Card -->
+          <article
+            class="bg-white rounded-xl border border-stone-200 shadow-sm overflow-hidden hover:shadow-2xl transition-shadow duration-300"
+          >
+            <div class="p-6 flex flex-col h-full">
+              <h3
+                class="text-2xl font-semibold text-[var(--color-darkred)] mb-2 hover:text-[var(--color-lightred)] transition-colors"
+              >
+                <a
+                  href="/blogs/semantic-search-vector-embeddings-nlp.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="block"
+                >
+                  Semantic Search Explained — Combining Vector Embeddings and
+                  NLP for Smarter Document Retrieval
+                </a>
+              </h3>
+              <time class="text-gray-500 text-sm mb-4">July 2025</time>
+              <p class="text-gray-700 flex-grow line-clamp-3">
+                Traditional keyword search often fails to capture the meaning
+                behind queries, especially in specialized or complex domains.
+                Semantic search uses vector embeddings to understand the intent
+                and context of queries, delivering far more relevant results.
+              </p>
+              <a
+                href="/blogs/semantic-search-vector-embeddings-nlp.html"
+                class="mt-6 inline-block self-start bg-[var(--color-lightred)] text-[var(--color-darkred)] font-semibold px-5 py-2 rounded-md shadow-md hover:bg-[#ff6666] transition"
+              >
+                Read More →
+              </a>
+            </div>
+          </article>
+
+          <!-- Add more blog cards similarly -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="text-center text-gray-500 mt-16 mb-8">
+      © 2025 Atharva Malji
+    </footer>
+  </body>
 </html>
