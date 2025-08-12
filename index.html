@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atharva Malji - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Customizing Tailwind theme colors */
+    :root {
+      --color-darkred: #2b0000;
+      --color-red: #800000;
+      --color-lightred: #ff4d4d;
+      --color-lightred-soft: #ff9999;
+    }
+  </style>
+</head>
+<body class="bg-[var(--color-darkred)] text-[var(--color-lightred-soft)] min-h-screen font-sans p-6 max-w-4xl mx-auto">
+
+  <header class="border-b-2 border-[var(--color-red)] pb-4">
+    <h1 class="text-5xl font-extrabold text-[var(--color-lightred)] mb-1">Atharva Malji</h1>
+    <p class="text-xl font-semibold text-[var(--color-lightred-soft)]">Computer Science Student & Software Developer | AI/ML Enthusiast</p>
+  </header>
+
+  <main class="mt-8 space-y-12">
+    <section>
+      <h2 class="text-3xl font-bold border-b border-[var(--color-red)] pb-2 mb-4">About Me</h2>
+      <p class="leading-relaxed text-lg max-w-3xl">
+        Hi, I’m Atharva — a passionate CS student at IU diving deep into AI, machine learning, and software development.
+        I love building full-stack applications, working with LLMs, and exploring distributed systems.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-3xl font-bold border-b border-[var(--color-red)] pb-2 mb-4">Projects & Experience</h2>
+      <ul class="list-disc list-inside space-y-2 text-lg max-w-3xl">
+        <li><strong>RAG Pipeline with Pinecone & Local LLMs:</strong> Created a scalable retrieval-augmented generation system combining vector DB and transformer models.</li>
+        <li><strong>Distributed Video Processing Service:</strong> Built a chunking and assembly pipeline to parallelize video encoding tasks using Redis queues.</li>
+        <li><strong>Master of Jokes Flask App:</strong> Developed a community-driven joke sharing and rating platform with role-based access control.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-3xl font-bold border-b border-[var(--color-red)] pb-2 mb-6">Blog</h2>
+
+      <article class="bg-[#400000] p-6 rounded-md shadow-lg mb-6 max-w-3xl">
+        <h3 class="text-xl font-semibold text-[var(--color-lightred)] mb-1">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="hover:underline">
+            Exploring NLP with Pinecone and LLMs
+          </a>
+        </h3>
+        <time class="block text-[var(--color-lightred-soft)] mb-3">August 2025</time>
+        <p>
+          A deep dive into building a retrieval-augmented generation pipeline using Pinecone vector DB and local LLMs.
+        </p>
+      </article>
+
+      <article class="bg-[#400000] p-6 rounded-md shadow-lg mb-6 max-w-3xl">
+        <h3 class="text-xl font-semibold text-[var(--color-lightred)] mb-1">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="hover:underline">
+            Distributed Video Processing at Scale
+          </a>
+        </h3>
+        <time class="block text-[var(--color-lightred-soft)] mb-3">July 2025</time>
+        <p>
+          My experience designing a chunker-processor-assembler system for parallel video encoding using Redis queues.
+        </p>
+      </article>
+
+      <!-- Add more blog posts by duplicating above article block -->
+    </section>
+  </main>
+
+  <footer class="mt-16 border-t border-[var(--color-red)] pt-6 text-center text-[var(--color-red)] font-medium">
+    © 2025 Atharva Malji
+  </footer>
+
+</body>
+</html>
